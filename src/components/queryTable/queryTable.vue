@@ -32,6 +32,7 @@ const props = defineProps({
   url: Function,
   form: Object,
 });
+console.log(0);
 
 const tableData = ref([]);
 const pagination = ref({
